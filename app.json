@@ -1,11 +1,11 @@
 {
   "android": {
-    "codigo": 22,
-    "nombre": "1.0.22",
+    "codigo": 23,
+    "nombre": "1.0.23",
     "novedades": [
-      "Tu progreso se guarda en Google Play",
-      "Álbum: cartas de torneo y Rey de los Torneos",
-      "Retas diarias, avatar de mujer y perfiles arreglados"
+      "Ligas del Torneo Semanal y nuevo Salón de Torneos",
+      "Ranked contra partidas guardadas y Podio histórico",
+      "Ruletas de Navidad y Año Nuevo, ¡y Don Ranón ahora habla!"
     ]
   },
   "ios": {
@@ -19,9 +19,9 @@
     "enlace": "https://apps.apple.com/app/id6828329180"
   },
   "mensaje": {
-    "id": 1,
-    "titulo": "🎉 Ya salió RABOTE 1.0.22",
-    "texto": "Tu progreso ahora se guarda en Google Play, cartas nuevas del álbum y retas diarias. ¡Actualiza en Play Store!",
+    "id": 2,
+    "titulo": "🎄 Ya llegó RABOTE 1.0.23",
+    "texto": "Ligas del Torneo Semanal, Ranked, Podio histórico y ruletas de Navidad y Año Nuevo. ¡Actualiza para no quedarte por fuera! (En iPhone llega en pocos días).",
     "hasta": "2026-12-03"
   }
 }
