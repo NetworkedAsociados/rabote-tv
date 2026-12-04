@@ -1,0 +1,24 @@
+name: Revisar reembolsos de Google Play
+
+# Dos veces al día (6:23 a. m. y 6:23 p. m. de Colombia) y a mano desde la pestaña Actions.
+on:
+  schedule:
+    - cron: "23 11,23 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet google-auth requests
+      - run: python .github/revisar_reembolsos.py
+        env:
+          RABOTE_GOOGLE_KEY: ${{ secrets.RABOTE_GOOGLE_KEY }}
