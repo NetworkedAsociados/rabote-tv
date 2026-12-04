@@ -1,5 +1,5 @@
 # Cambia el "mensaje para todos" de app.json (nuevo número = el juego vuelve a avisar).
-# Lo corre la acción "Mensaje rotativo" 4 veces al día. Se apaga con "rotar": false en mensajes.json.
+# Lo corre la acción "Mensaje rotativo" 3 veces al día. Se apaga con "rotar": false en mensajes.json.
 import json, datetime
 cfg = json.load(open(".github/mensajes.json", encoding="utf-8"))
 hoy = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=5)).date()
