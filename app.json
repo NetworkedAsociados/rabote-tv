@@ -1,27 +1,27 @@
 {
   "android": {
-    "codigo": 23,
-    "nombre": "1.0.23",
+    "codigo": 24,
+    "nombre": "1.0.24",
     "novedades": [
-      "Ligas del Torneo Semanal y nuevo Salón de Torneos",
-      "Ranked contra partidas guardadas y Podio histórico",
-      "Ruletas de Navidad y Año Nuevo, ¡y Don Ranón ahora habla!"
+      "Torneos Semanal y Diario solo con la última versión",
+      "Pantallas ajustadas para celulares largos",
+      "Modo Local horizontal y arreglos en amigos"
     ]
   },
   "ios": {
-    "codigo": 22,
-    "nombre": "1.0.22",
+    "codigo": 24,
+    "nombre": "1.0.24",
     "novedades": [
-      "Tu progreso se guarda en Game Center",
-      "8 cartas nuevas de torneo y el título Rey de los Torneos",
-      "Avatar de mujer renovado y perfiles corregidos"
+      "Torneos Semanal y Diario solo con la última versión",
+      "Pantallas ajustadas para celulares largos",
+      "Modo Local horizontal y arreglos en amigos"
     ],
     "enlace": "https://apps.apple.com/app/id6828329180"
   },
   "mensaje": {
-    "id": 3,
-    "titulo": "🏆 Empezaron las Ligas de RABOTE",
-    "texto": "Todos arrancan en Bronce: los mejores del Torneo Semanal suben a Plata y Oro. ¡Actualiza a la 1.0.23 y defiende tu puesto!",
-    "hasta": "2026-12-05"
+    "id": 4,
+    "titulo": "⚠️ Actualiza para seguir jugando torneos",
+    "texto": "El Torneo Semanal y el Diario ahora son solo para la última versión de RABOTE. Actualiza en tu tienda: no pierdes tu progreso.",
+    "hasta": "2026-12-06"
   }
 }
