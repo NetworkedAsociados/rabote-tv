@@ -1,0 +1,20 @@
+name: Mensaje rotativo
+# 4 veces al día (9 a. m., 12 m., 3 p. m. y 6 p. m. de Colombia): nuevo "mensaje para todos" en app.json.
+on:
+  schedule:
+    - cron: "7 14,17,20,23 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rotar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/rotar_mensaje.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add app.json
+          git commit -m "Mensaje rotativo" || exit 0
+          git push

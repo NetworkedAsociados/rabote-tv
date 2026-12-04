@@ -1,0 +1,11 @@
+{
+  "rotar": true,
+  "rotar_hasta": "2026-12-31",
+  "dias_vigencia": 1,
+  "mensajes": [
+    {"titulo": "⚠️ Actualiza para seguir jugando torneos", "texto": "El Torneo Semanal y el Diario ahora son solo para la última versión de RABOTE. Actualiza en tu tienda: no pierdes tu progreso."},
+    {"titulo": "🏆 Torneos solo con la última versión", "texto": "Para seguir jugando el Torneo Semanal y el Diario, actualiza RABOTE en tu tienda. ¡No pierdes tu progreso!"},
+    {"titulo": "⚠️ ¿Ya actualizaste RABOTE?", "texto": "Sin la última versión no puedes jugar los torneos. Actualiza gratis en tu tienda y sigue con todo tu progreso."},
+    {"titulo": "🎯 Hoy hay torneo y te falta actualizar", "texto": "Tus rivales ya están en la tabla. Actualiza RABOTE en tu tienda para entrar al Torneo Semanal y al Diario."}
+  ]
+}
