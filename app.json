@@ -1,20 +1,20 @@
 {
   "android": {
-    "codigo": 24,
-    "nombre": "1.0.24",
+    "codigo": 25,
+    "nombre": "1.0.25",
     "novedades": [
-      "Torneos Semanal y Diario solo con la última versión",
-      "Pantallas ajustadas para celulares largos",
-      "Modo Local horizontal y arreglos en amigos"
+      "Don Ranón renovado: nuevas voces, poses y secretos",
+      "Juegos Locos con amigos y en las Retas",
+      "Tienda nueva y progreso más seguro en la nube"
     ]
   },
   "ios": {
-    "codigo": 24,
-    "nombre": "1.0.24",
+    "codigo": 25,
+    "nombre": "1.0.25",
     "novedades": [
-      "Torneos Semanal y Diario solo con la última versión",
-      "Pantallas ajustadas para celulares largos",
-      "Modo Local horizontal y arreglos en amigos"
+      "Don Ranón renovado: nuevas voces, poses y secretos",
+      "Juegos Locos con amigos y en las Retas",
+      "Tienda nueva y progreso más seguro en la nube"
     ],
     "enlace": "https://apps.apple.com/app/id6828329180"
   },
