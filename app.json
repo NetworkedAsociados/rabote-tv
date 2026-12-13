@@ -1,20 +1,20 @@
 {
   "android": {
-    "codigo": 25,
-    "nombre": "1.0.25",
+    "codigo": 26,
+    "nombre": "1.0.26",
     "novedades": [
-      "Don Ranón renovado: nuevas voces, poses y secretos",
-      "Juegos Locos con amigos y en las Retas",
-      "Tienda nueva y progreso más seguro en la nube"
+      "Ranked renovado: botón en el menú, rival misterioso y ranking global",
+      "Juegos Locos: ranas, botellas y bocín x2, x3 ¡y hasta x5!",
+      "Legendarios con efecto propio e inventario renovado"
     ]
   },
   "ios": {
-    "codigo": 25,
-    "nombre": "1.0.25",
+    "codigo": 26,
+    "nombre": "1.0.26",
     "novedades": [
-      "Don Ranón renovado: nuevas voces, poses y secretos",
-      "Juegos Locos con amigos y en las Retas",
-      "Tienda nueva y progreso más seguro en la nube"
+      "Ranked renovado: botón en el menú, rival misterioso y ranking global",
+      "Juegos Locos: ranas, botellas y bocín x2, x3 ¡y hasta x5!",
+      "Legendarios con efecto propio e inventario renovado"
     ],
     "enlace": "https://apps.apple.com/app/id6828329180"
   },
